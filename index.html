@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#0ea5e9" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="stylesheet" href="styles.css" />
+  <title>My Web App</title>
+</head>
+<body>
+  <h1>Hello 👋</h1>
+  <p>Welcome to your phone-friendly web app!</p>
+
+  <input id="name" placeholder="Enter your name..." />
+  <button id="btn">Say Hello</button>
+  <p id="output"></p>
+
+  <script>
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('./sw.js');
+    }
+  </script>
+  <script src="app.js"></script>
+</body>
+</html>
